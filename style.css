@@ -1,0 +1,46 @@
+/* Estilos generales */
+body {
+    background-color: #c919a3; 
+    /* fondo oscuro */
+    color: white;
+     /* texto blanco */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Título */
+h1 {
+    color: #d57f7f;
+     /* azul claro */
+    margin-bottom: 20px;
+}
+
+/* Imágenes */
+img {
+    width: 300px;
+    margin: 15px;
+    border-radius: 10px;
+}
+
+/* NAVBAR este debe explicarse en la classe 3 */
+nav {
+    background-color: transparent; /* no rompe tu fondo azul */
+    padding: 15px;
+    text-align: center;
+}
+
+/* LINKS */
+nav a {
+    color: rgb(0, 255, 162);              /* letras blancas */
+    text-decoration: none;     /* quitar subrayado */
+    margin: 0 15px;            /* espacio entre links */
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* EFECTO HOVER (cuando pasas el mouse) */
+nav a:hover {
+    color: #00ffff; /* azul claro tipo glow */
+}
